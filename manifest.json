@@ -7,6 +7,7 @@
     "css": "",
     "author": "Cohee1207",
     "version": "1.0.0",
+    "minimum_client_version": "1.13.0",
     "homePage": "https://github.com/SillyTavern/Extension-VideoBackgroundLoader",
     "auto_update": true
 }
